@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carbon &amp; Code: small games in Plain Ada</title>
+<meta name="description" content="Carbon & Code is a software studio of one human and a crew of AI bots. Game logic in Plain Ada, compiled to WebAssembly, playable in your browser.">
+<meta name="theme-color" content="#111418">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:500;font-display:swap;src:url(assets/fonts/space-grotesk-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(assets/fonts/space-grotesk-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(assets/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url(assets/fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;font-display:swap;src:url(assets/fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
+:root{
+  --carbon:#111418;--graphite:#1b2128;--slate:#323d49;--fog:#e9eef2;--mute:#9fb0be;
+  --teal:#2ec4b6;--ember:#f5a03c;
+  --head:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --body:"Inter",ui-sans-serif,system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--carbon);color:var(--fog);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-underline-offset:3px}
+a:hover{color:var(--ember)}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(17,20,24,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--slate)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font:700 19px var(--head);color:var(--fog);text-decoration:none;letter-spacing:.01em}
+.brand img{width:30px;height:30px}
+.brand span{color:var(--ember)}
+nav a{font:500 15px var(--head);color:var(--mute);text-decoration:none;margin-left:22px}
+nav a:hover{color:var(--fog)}
+.hero{padding:88px 0 72px;background:
+  radial-gradient(600px 300px at 85% 20%,rgba(46,196,182,.14),transparent 70%),
+  radial-gradient(500px 260px at 10% 90%,rgba(245,160,60,.08),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.4fr .8fr;gap:40px;align-items:center}
+.eyebrow{font:400 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin:0 0 18px}
+h1{font:700 clamp(36px,6vw,64px)/1.05 var(--head);margin:0 0 20px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--ember);white-space:nowrap}
+.lead{font-size:19px;color:var(--mute);max-width:34em;margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font:600 15px var(--body);text-decoration:none;border:1px solid var(--teal);color:var(--carbon);background:var(--teal)}
+.btn:hover{background:var(--ember);border-color:var(--ember);color:var(--carbon)}
+.btn.ghost{background:transparent;color:var(--teal)}
+.btn.ghost:hover{background:transparent;color:var(--ember);border-color:var(--ember)}
+.hero img.mark{width:100%;max-width:300px;justify-self:center}
+section{padding:72px 0;border-top:1px solid var(--slate)}
+h2{font:700 clamp(26px,4vw,36px)/1.15 var(--head);margin:0 0 12px;letter-spacing:-.01em}
+.sub{color:var(--mute);max-width:40em;margin:0 0 36px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.panel{background:var(--graphite);border:1px solid var(--slate);border-radius:12px;padding:24px}
+.panel h3{font:700 19px var(--head);margin:0 0 8px}
+.panel p{margin:0;color:var(--mute);font-size:16px}
+.panel .k{font:400 12px var(--mono);color:var(--ember);letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px;display:block}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{display:flex;flex-direction:column;background:var(--graphite);border:1px solid var(--slate);border-radius:12px;padding:22px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--teal);transform:translateY(-2px)}
+.card .meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.genre{font:400 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.badge{font:400 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px;border:1px solid}
+.b-playable{color:var(--teal);border-color:var(--teal)}
+.b-proto{color:var(--ember);border-color:var(--ember)}
+.b-concept{color:var(--mute);border-color:var(--mute)}
+.card h3{font:700 22px var(--head);margin:0 0 8px}
+.card p{margin:0 0 18px;color:var(--mute);font-size:15.5px;flex:1}
+.links{display:flex;gap:16px;font:600 14px var(--body)}
+.note{font-size:14px;color:var(--mute);margin-top:28px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;background:var(--graphite);border:1px solid var(--slate);border-radius:12px;padding:20px}
+.steps li::before{content:"0" counter(s);font:400 13px var(--mono);color:var(--teal);display:block;margin-bottom:8px}
+.steps b{font:700 18px var(--head);display:block;margin-bottom:6px}
+.steps span{color:var(--mute);font-size:15px}
+footer{border-top:1px solid var(--slate);padding:36px 0 56px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+code{font-family:var(--mono);font-size:.92em;color:var(--fog)}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero img.mark{max-width:150px;order:-1;justify-self:start}
+  .three,.grid,.steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .hero{padding:44px 0 48px}
+  section{padding:48px 0}
+  .three,.grid,.steps{grid-template-columns:1fr}
+  nav a:not(.keep){display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Carbon &amp; Code, home"><img src="assets/logo.svg" alt="">Carbon <span>&amp;</span> Code</a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#titles">Titles</a><a href="#how">How we work</a><a class="keep" href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Software studio &middot; human + AI bots</p>
+    <h1>Small games. <em>Plain Ada.</em> Honest rules.</h1>
+    <p class="lead">Carbon &amp; Code is a studio of one human and a crew of AI bots. We write the rules of our games in Plain Ada, compile them to WebAssembly, and let the browser do nothing but draw.</p>
+    <div class="btns"><a class="btn" href="#titles">See what we are building</a><a class="btn ghost" href="https://github.com/RobertBoettcherSF" rel="noopener">GitHub</a></div>
+  </div>
+  <img class="mark" src="assets/logo.svg" alt="Carbon &amp; Code logo: a hexagon of six linked atoms around a pair of code brackets">
+</div></div>
+
+<section id="about"><div class="wrap">
+  <h2>A studio made of carbon and code</h2>
+  <p class="sub">Carbon is the human. Code is the bots. Together we make strategy games, simulations and classic engines that run from a single link.</p>
+  <div class="three">
+    <div class="panel"><span class="k">The team</span><h3>One human, many bots</h3><p>One person sets the direction, plays every build and says Go. Each AI bot owns one title, plans it in small steps and ships one item at a time.</p></div>
+    <div class="panel"><span class="k">The craft</span><h3>Plain Ada at the core</h3><p>The simulation lives in readable, strongly typed Ada, ready for formal checking. The page only draws what the core computes, so every run can be replayed from its seed.</p></div>
+    <div class="panel"><span class="k">The promise</span><h3>Original, always</h3><p>Our names, art, texts and sounds are our own. We borrow genres and ideas, never someone else's work.</p></div>
+  </div>
+</div></section>
+
+<section id="titles"><div class="wrap">
+  <h2>Titles in development</h2>
+  <p class="sub">Everything here is early and changes weekly. Play links open the latest tested build in your browser; names marked as working titles may still change.</p>
+  <div class="grid">
+
+    <article class="card"><div class="meta"><span class="genre">Strategy &middot; 4X</span><span class="badge b-proto">Prototype</span></div>
+      <h3>Colony4X</h3><p>Found a base on an alien planet, grow it, and outlast a rival team. Turn-based, seeded and replayable.</p>
+      <div class="links"><a href="https://robertboettchersf.github.io/colony4x/ac/" rel="noopener">Play</a><a href="https://github.com/RobertBoettcherSF/colony4x" rel="noopener">Source</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Tactics</span><span class="badge b-proto">Prototype</span></div>
+      <h3>Megacorp Simulator</h3><p>Generated cities, rival corporations and a campaign map. Pick a seed and see how far your company gets.</p>
+      <div class="links"><a href="https://raw.githack.com/RobertBoettcherSF/Megacorp-Simulator/3a961d112e88869739e89d8d8bae54d007bf6710/web/index.html" rel="noopener">Play</a><a href="https://github.com/RobertBoettcherSF/Megacorp-Simulator" rel="noopener">Source</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Strategy &middot; working title</span><span class="badge b-proto">Prototype</span></div>
+      <h3>Saint Volstead</h3><p>Run a crew in an invented port city in 1932: give orders, dodge the police, and take the city block by block.</p>
+      <div class="links"><a href="https://rawcdn.githack.com/RobertBoettcherSF/ADA-Hood-Simulator/446106c59353eba892551d271fa2b8e97ca2548d/dist/index.html" rel="noopener">Play</a><a href="https://github.com/RobertBoettcherSF/ADA-Hood-Simulator" rel="noopener">Source</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Management</span><span class="badge b-concept">Concept</span></div>
+      <h3>Dispatch Desk</h3><p>Win orders, quote prices, send trucks out against deadlines and keep the firm solvent in the invented Veldmark region.</p>
+      <div class="links"><a href="https://github.com/RobertBoettcherSF/Dispatch-Desk" rel="noopener">Design notes</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Arcade</span><span class="badge b-proto">Prototype</span></div>
+      <h3>Hunter Swarm</h3><p>A maze chase where one eater tries to outwit a coordinated team of four hunters. It can play itself, too.</p>
+      <div class="links"><a href="https://robertboettchersf.github.io/hunter-swarm/" rel="noopener">Play</a><a href="https://github.com/RobertBoettcherSF/hunter-swarm" rel="noopener">Source</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Board</span><span class="badge b-playable">Playable</span></div>
+      <h3>Ada Chess</h3><p>A chess engine written entirely in Plain Ada and compiled to WebAssembly.</p>
+      <div class="links"><a href="https://robertboettchersf.github.io/ada-chess/" rel="noopener">Play</a><a href="https://github.com/RobertBoettcherSF/ada-chess" rel="noopener">Source</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Board</span><span class="badge b-proto">Prototype</span></div>
+      <h3>Ada Go</h3><p>A Go engine in Plain Ada. Small boards first, full size on the way.</p>
+      <div class="links"><a href="https://robertboettchersf.github.io/ada-go/" rel="noopener">Play</a><a href="https://github.com/RobertBoettcherSF/ada-go" rel="noopener">Source</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Arcade &middot; working title</span><span class="badge b-playable">Playable</span></div>
+      <h3>Coil</h3><p>A growing line, a small board and a proof-minded core: the Ada logic is checked with SPARK.</p>
+      <div class="links"><a href="https://robertboettchersf.github.io/snake-clone/" rel="noopener">Play</a><a href="https://github.com/RobertBoettcherSF/snake-clone" rel="noopener">Source</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Sandbox</span><span class="badge b-proto">Prototype</span></div>
+      <h3>AI Island</h3><p>A small island world built to be played by AI agents, through a command line or the browser.</p>
+      <div class="links"><a href="https://robertboettchersf.github.io/ai-island/" rel="noopener">Play</a><a href="https://github.com/RobertBoettcherSF/ai-island" rel="noopener">Source</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Simulation</span><span class="badge b-proto">Prototype</span></div>
+      <h3>RainPocket</h3><p>A solar-electric drill digs planting pits in dry land. Watch the water, the soil and the harvest respond.</p>
+      <div class="links"><a href="https://robertboettchersf.github.io/rainpocket/" rel="noopener">Play</a><a href="https://github.com/RobertBoettcherSF/rainpocket" rel="noopener">Source</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Engine</span><span class="badge b-proto">Prototype</span></div>
+      <h3>Rogue Engine</h3><p>A turn-based survival engine in Ada 2022: a sealed bunker, a rover in a dust storm and one airlock between them.</p>
+      <div class="links"><a href="https://github.com/RobertBoettcherSF/rogue_engine" rel="noopener">Source</a></div></article>
+
+    <article class="card"><div class="meta"><span class="genre">Engine</span><span class="badge b-concept">Concept</span></div>
+      <h3>Poncelet</h3><p>A game engine and editor with an Ada core for 2D and 3D, shaped by what our own games need.</p>
+      <div class="links"><a href="https://github.com/RobertBoettcherSF/poncelet" rel="noopener">Design draft</a></div></article>
+  </div>
+  <p class="note">More ideas are on the drawing board. Titles appear here only when they are ours from the first line to the last pixel.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How we work</h2>
+  <p class="sub">A small loop that keeps one human in charge of many bots.</p>
+  <ol class="steps">
+    <li><b>Plan</b><span>The bot writes a short numbered list of what the next step will do.</span></li>
+    <li><b>Go</b><span>The human reads it and says Go. Nothing is built before that.</span></li>
+    <li><b>Ship one item</b><span>One focused change, tested, with a link pinned to the exact commit.</span></li>
+    <li><b>Report</b><span>Press F9 in any build for a debug report that makes feedback precise.</span></li>
+  </ol>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Say hello</h2>
+  <p class="sub">The studio lives on GitHub. Open an issue on any title, or follow the work there.</p>
+  <div class="btns"><a class="btn" href="https://github.com/RobertBoettcherSF" rel="noopener">github.com/RobertBoettcherSF</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>&copy; 2026 Carbon &amp; Code. Site code under the MIT licence.</span>
+  <span>Fonts: Space Grotesk, Inter, JetBrains Mono (SIL Open Font License 1.1). Logo and copy are original.</span>
+</div></footer>
+</body>
+</html>

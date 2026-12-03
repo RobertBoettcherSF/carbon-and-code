@@ -1,0 +1,31 @@
+# Studio rules
+
+Short and binding. Robert's word beats this file; changes get a line in `DECISIONS.md`.
+
+## 1. Copyright first (Robert, 2026-12-03)
+
+**Never take over names, graphics, texts, sounds, data tables or other protected content.**
+
+- Everything we publish is original: logo, fonts (free licences only, licence noted), site copy, images, game names, unit/character names, art, audio.
+- Inspiration by genre or mechanics is fine. Copying titles, assets, texts, numbers or file/format names from a commercial game is not.
+- Commercial originals that Robert owns (installers, zips) are for private study or for a "bring your own zip" option that runs in his browser. They are **never committed, uploaded or shown** in a repo, a page or a screenshot.
+- Do not use third-party trademarks as our titles, in UI strings, repo descriptions or on the public site. Use a **working title** until a name is cleared. Naming a source in a private document is fine; in a public one only where legally required for attribution.
+- Every game in `games/ROSTER.md` carries an IP-risk flag (none / low / medium / high). **Medium and high are fixed before any public push or site listing**, and the first-listed action in the roster note is the fix.
+- Fonts and code from outside need a free licence (OFL, MIT, Apache). Note it in `brand/IDENTITY.md`.
+- Doubt means: ask Robert before publishing.
+
+## 2. Language
+
+English everywhere (code, docs, labels, commits). German only in chat with Robert, or as a deliberate game translation.
+
+## 3. Privacy
+
+No private info in any repo: health, family, finances, correspondence, addresses, secret-gist ids in public files. The public site repo contains only site files.
+
+## 4. Build rules for game bots
+
+The bots follow the shared brain (`ada-bot-brain`): a numbered plan, then Robert says Go (a bare "OK" counts), one item per Go, a commit-pinned githack link, an F9 debug report. This studio adds none of its own build rules; it only coordinates (see `COORDINATION.md`).
+
+## 5. Robert tests one thing at a time
+
+Never ask him to open two things at once. The queue is `games/TEST-QUEUE.md`.

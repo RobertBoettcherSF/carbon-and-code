@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Carbon &amp; Code logo">
+  <title>Carbon &amp; Code logo</title>
+  <polygon points="118.0,64.0 91.0,110.8 37.0,110.8 10.0,64.0 37.0,17.2 91.0,17.2" fill="none" stroke="#2EC4B6" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="118.0" cy="64.0" r="8.5" fill="#2EC4B6"/><circle cx="91.0" cy="110.8" r="8.5" fill="#2EC4B6"/><circle cx="37.0" cy="110.8" r="8.5" fill="#2EC4B6"/><circle cx="10.0" cy="64.0" r="8.5" fill="#2EC4B6"/><circle cx="37.0" cy="17.2" r="8.5" fill="#2EC4B6"/><circle cx="91.0" cy="17.2" r="8.5" fill="#2EC4B6"/>
+  <path d="M54 46 L36 64 L54 82 M74 46 L92 64 L74 82" fill="none" stroke="#F5A03C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
