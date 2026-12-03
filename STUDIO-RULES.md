@@ -36,3 +36,11 @@ Never ask him to open two things at once. The queue is `games/TEST-QUEUE.md`.
 ## 6. Licence
 
 Studio repos use MIT. If a repo is missing a `LICENSE` file, add one. If it still says "All rights reserved", change it to MIT after confirming the tree holds only our original work (and correctly attributed free-licence third-party code, such as fonts or a runtime exception noted in NOTICE).
+
+## Original-game data mode (Robert, 2026-12-03 12:36)
+
+> "I think having an option using an original zip is fine. Goal is always we make a game that plays similar with zip, then we work out playable without it too."
+
+- An optional mode may read the player's own copy of the original game's files at runtime.
+- Those files are never committed, uploaded or redistributed.
+- Visible names in the repo stay neutral, and the game must also become playable without the zip.

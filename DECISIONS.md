@@ -13,3 +13,5 @@
 | S-009 | 2026-12-03 | No forks of, or connections to, existing repos or games we drew inspiration from. | Robert |
 | S-010 | 2026-12-03 | Ark Two is archived for now (GitHub archive of `Ada-Ark-Two-Simulator`, reversible). | Robert |
 | S-011 | 2026-12-03 | MIT licence everywhere in the studio. Nothing copyrighted goes in the repos. | Robert |
+
+- S-012 (2026-12-03 12:36, Robert): optional original-zip mode allowed (player-supplied, never committed); goal is a game that plays similar with the zip, then playable without it.
