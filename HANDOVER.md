@@ -19,3 +19,8 @@
 ## Facts to remember
 - Site preview: `raw.githack.com/RobertBoettcherSF/carbon-and-code-site/<sha>/index.html`; update the sha after every push.
 - Secret gist ids (Reckoning, Roguelike Jungle, Liftoff Lab) never go into public files.
+
+## Links (2026-12-03)
+- Private repo: https://github.com/RobertBoettcherSF/carbon-and-code
+- Public site repo: https://github.com/RobertBoettcherSF/carbon-and-code-site (commit `88f8258`)
+- Site preview (pinned): https://rawcdn.githack.com/RobertBoettcherSF/carbon-and-code-site/88f8258db837e0d86d7dc1c022c18bd6addb2424/index.html (githack shows its "One more step" page first: tap "Open the page")
