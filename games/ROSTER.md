@@ -1,6 +1,6 @@
 # Games roster
 
-Compiled 2026-12-03 by the overseer from the bots' own transcripts and the GitHub repos of `RobertBoettcherSF`. All links below returned HTTP 200 on 2026-12-03 (curl). Dates are the last GitHub push (UTC day) or, for gist-only titles, the bot's last release message. "Bot" means the Grok Bot that owns the title; agent ids are in `bots/DIRECTORY.md`.
+Compiled 2026-12-03, updated later the same day by the overseer from the bots' own transcripts and the GitHub repos of `RobertBoettcherSF`. All links below returned HTTP 200 on 2026-12-03 (curl). Dates are the last GitHub push (UTC day) or, for gist-only titles, the bot's last release message. "Bot" means the Grok Bot that owns the title; agent ids are in `bots/DIRECTORY.md`.
 
 **IP risk legend** (rule 1 in `STUDIO-RULES.md`): none, low, **MEDIUM** or **HIGH**. Medium and high mean the title, assets or content look derived from protected IP. They are fixed before a public listing. The site lists only titles that are low or lower, or medium with a working title and a clean public repo.
 
@@ -49,8 +49,10 @@ Fields: repo, playable link (checked), tech, state, last activity, IP risk.
 - **IP risk: MEDIUM.** Tactical cyberpunk megacorp game in the spirit of a classic commercial title; the README offers an optional "Pick Syndicate zip" import (user's own zip, never uploaded). Fix: drop the trademark name from README/UI text, confirm no original names, maps or sprites remain.
 
 ### ADA-Megacorp-Simulator (older repo), bot Megacorp Simulator
-- Repo: https://github.com/RobertBoettcherSF/ADA-Megacorp-Simulator (public, MIT); play (v0.8.0 page): https://rawcdn.githack.com/RobertBoettcherSF/ADA-Megacorp-Simulator/8ed2f3e69664d7b06367fa8ba9a6f541a62aa100/web/index.html . Last push 2026-11-10.
-- **IP risk: HIGH.** Description says "based on freesynd"; the README admits an imported game tree was removed in 0.8.0 but "older git commits still do" contain it, in a public repo. Fix (needs Robert's decision): make the repo private or archive it, or replace it with a fresh repo without that history. Do not link it publicly.
+- Repo: https://github.com/RobertBoettcherSF/ADA-Megacorp-Simulator — **made private 2026-12-03** (reversible). MIT on the current tree; older commits still hold an imported game tree, which is why it left public view. Last push 2026-11-10.
+- The GitHub homepage had pointed at a third-party project; that homepage field was cleared when the repo was made private. The description no longer names that project.
+- Githack URLs for this repo still returned HTTP 200 immediately after the change (likely cache) and should be treated as retired. GitHub itself already returns 404 to anonymous visitors. Do not share or list play links.
+- **IP risk: HIGH (contained).** History is unchanged; the repo is private so that history is no longer public. Do not make it public again without rewriting or dropping that history.
 
 ### Hood Simulator, bot Hood Simulator (`d9c46be0-bde6-40e6-bd29-a0a3bfefa02e`)
 - Repos: https://github.com/RobertBoettcherSF/ADA-Hood-Simulator (public, MIT, Ada port); https://github.com/RobertBoettcherSF/Hood-Simulator (public, TypeScript reference); `ADA-Hood-Simulator-Assets` (private art and audio).
@@ -104,9 +106,9 @@ Fields: repo, playable link (checked), tech, state, last activity, IP risk.
 - Secret gist (id held by the bot). Tech: 6-DOF rocket physics in Plain Ada to WASM, English only. State: v0.5.0 (2026-11-03): model-rocket motors, apogee warning, altimeter CSV overlay. **IP risk: low.** Motor data comes from thrustcurve.org: confirm its terms and credit it.
 
 ### Ark Two walk-through, bot Blender Ark Two Project (`3bc45329-2fb5-464e-9500-c9195d685c9d`), model by Blender (`2bc4a757-49cf-4611-aebd-daaf70b0f24f`)
-- Repo: https://github.com/RobertBoettcherSF/Ada-Ark-Two-Simulator (public, no licence file). Pinned (latest on `main`): https://raw.githack.com/RobertBoettcherSF/Ada-Ark-Two-Simulator/9e6a6eac23ea74c0ca260e20877d91483859ab96/web/index.html
-- Tech: Blender glTF model + three.js viewer; Ada simulation planned (WASM). State: v008.x list awaiting Robert's Go; GitHub's last push is 2026-11-09, so newer viewer builds may not be on `main` yet. Confirm.
-- **IP risk: MEDIUM.** Memorial walk-through of a real person's shelter; the floorplan GIF is the authority. Its copyright status is unknown, and the repo's own policy allows only our own models, code and data. Fix: ask Robert where the floorplan came from; do not republish it; keep it off the studio site until cleared.
+- Repo: https://github.com/RobertBoettcherSF/Ada-Ark-Two-Simulator — **archived 2026-12-03** (GitHub archive, reversible; still public, read-only). No licence file. Last push on `main` was 2026-11-09.
+- Tech: Blender glTF model + three.js viewer; Ada simulation planned (WASM). Work is paused. Githack still serves the last public commit while the repo stays public.
+- **IP risk: MEDIUM (held).** Robert said the floorplan came from a GIF and, with no feedback from people who were inside, the project is archived for now. Do not add the GIF or other third-party material. Kept off the studio site.
 
 ### Rogue Engine, bot Roberts Diary (`0e00e636-fc69-4fa7-bd70-bdcc1f937bba`)
 - Repo: https://github.com/RobertBoettcherSF/rogue_engine (public, MIT). Terminal only (`make play`). Tech: Ada 2022; bunker and rover survival scenarios. Last push 2026-11-30. **IP risk: low.** Bot has no recorded transcript yet.

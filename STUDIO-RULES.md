@@ -13,6 +13,9 @@ Short and binding. Robert's word beats this file; changes get a line in `DECISIO
 - Every game in `games/ROSTER.md` carries an IP-risk flag (none / low / medium / high). **Medium and high are fixed before any public push or site listing**, and the first-listed action in the roster note is the fix.
 - Fonts and code from outside need a free licence (OFL, MIT, Apache). Note it in `brand/IDENTITY.md`.
 - Doubt means: ask Robert before publishing.
+- **No forks of, and no connections to, existing repos or games we drew inspiration from** (S-009). Do not link, name, or import those projects in public files.
+- **MIT licence on every studio repo** (S-011). Nothing copyrighted goes in the repos.
+
 
 ## 2. Language
 
@@ -29,3 +32,7 @@ The bots follow the shared brain (`ada-bot-brain`): a numbered plan, then Robert
 ## 5. Robert tests one thing at a time
 
 Never ask him to open two things at once. The queue is `games/TEST-QUEUE.md`.
+
+## 6. Licence
+
+Studio repos use MIT. If a repo is missing a `LICENSE` file, add one. If it still says "All rights reserved", change it to MIT after confirming the tree holds only our original work (and correctly attributed free-licence third-party code, such as fonts or a runtime exception noted in NOTICE).

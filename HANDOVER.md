@@ -1,26 +1,21 @@
-# Handover (2026-12-03)
+# Handover (2026-12-03, afternoon)
 
 ## State
-- Phase 1 done: private repo, games roster, identity draft, logo, one-page site draft (private copy in `site/`, public preview repo `carbon-and-code-site`).
-- Robert is the only tester and can do one thing at a time.
+- Phase 1 done: private repo, games roster, identity (logo approved), one-page site.
+- Phase 2 started: Robert's decisions S-007–S-011 recorded.
+- `Ada-Ark-Two-Simulator` is archived (reversible, still public read-only).
+- `ADA-Megacorp-Simulator` is private (reversible); homepage cleared. GitHub is 404 to anonymous visitors; githack may still cache the old page for a while.
+- Briefs to send: `bots/BRIEFS-2026-12-03.md`. Other bots' active repos were not edited.
 
-## Next steps (suggested)
-1. Robert reviews the site and the roster flags; answers the open questions below.
-2. Fix HIGH/MEDIUM IP flags with the owning bots (via Robert or by message once the channel is decided): old Megacorp repo history, Reckoning provenance check, Hood data check, Sim Earth Clone / Sim Ant Clone working titles.
-3. Choose 3 flagship titles for the site's front row.
-4. Add `LICENSE` files where missing (Colony4X, Ark Two, Irlmaier) and decide Poncelet's licence.
-5. Keep `games/TEST-QUEUE.md` current.
+## Next steps
+1. Send the briefs (the overseer may message bots directly). Robert tests the githack links they return, one at a time (`games/TEST-QUEUE.md`).
+2. After each bot ships: curl-verify the pinned link, update the roster, and refresh the site if a public title changed.
+3. Choose 3 flagship titles for the site's front row (still open).
 
-## Open questions for Robert
-1. May the overseer message the other bots directly (rooms or mentions), or should it only prepare briefs for you?
-2. The old repo `ADA-Megacorp-Simulator` still holds an imported FreeSynd tree in its public git history. Archive or make private?
-3. Ark Two uses a floorplan GIF as its authority. Where does it come from, and may it be shown publicly?
+## Open questions
+None from the previous three. New, only if needed later: when (or whether) to reopen Ark Two.
 
-## Facts to remember
-- Site preview: `raw.githack.com/RobertBoettcherSF/carbon-and-code-site/<sha>/index.html`; update the sha after every push.
-- Secret gist ids (Reckoning, Roguelike Jungle, Liftoff Lab) never go into public files.
-
-## Links (2026-12-03)
+## Links
 - Private repo: https://github.com/RobertBoettcherSF/carbon-and-code
-- Public site repo: https://github.com/RobertBoettcherSF/carbon-and-code-site (commit `88f8258`)
-- Site preview (pinned): https://rawcdn.githack.com/RobertBoettcherSF/carbon-and-code-site/88f8258db837e0d86d7dc1c022c18bd6addb2424/index.html (githack shows its "One more step" page first: tap "Open the page")
+- Public site repo: https://github.com/RobertBoettcherSF/carbon-and-code-site
+- Site preview: update the pinned sha in this file after each site push.

@@ -8,3 +8,8 @@
 | S-004 | 2026-12-03 | Robert tests one item at a time; the overseer keeps one open item in `games/TEST-QUEUE.md`. | Robert |
 | S-005 | 2026-12-03 | Brand: carbon/teal/ember palette, Space Grotesk + Inter + JetBrains Mono (all SIL OFL 1.1, self-hosted), original hexagon-and-brackets logo. Draft; Robert may change. | overseer (draft) |
 | S-006 | 2026-12-03 | Site lists only titles with public repos and IP risk low, or medium with a working title; HIGH items and the memorial Ark Two project are held back. | overseer (draft) |
+| S-007 | 2026-12-03 | Logo approved. | Robert |
+| S-008 | 2026-12-03 | The overseer may message other bots directly. Robert tests through the githack links the overseer shares. | Robert |
+| S-009 | 2026-12-03 | No forks of, or connections to, existing repos or games we drew inspiration from. | Robert |
+| S-010 | 2026-12-03 | Ark Two is archived for now (GitHub archive of `Ada-Ark-Two-Simulator`, reversible). | Robert |
+| S-011 | 2026-12-03 | MIT licence everywhere in the studio. Nothing copyrighted goes in the repos. | Robert |
