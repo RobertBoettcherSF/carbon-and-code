@@ -141,3 +141,14 @@ Stormpetrel / tanker game: no agent, repo or transcript hit across the visible b
 
 ## Coverage
 All agent folders (about 72 at compile time) were listed. Transcripts of the roughly 25 game-related bots were searched; bots for private matters (correspondence, family, health, finances, relocation) were deliberately not read for the roster and are not recorded here. "Roberts Diary", "Game Engine Project" and "Irlmaier Simulation" have little or no transcript, so their rows come from their repos.
+
+## Planned (Robert, 2026-12-03), no bot or repo yet; each needs an original working title
+
+| Inspiration (internal only) | Stage | Bot |
+|---|---|---|
+| Biing | planned | unassigned |
+| Call to Power | planned | unassigned |
+| Tropico | planned | unassigned |
+| Airline Tycoon | planned | unassigned |
+| Sudden Strike | maybe | unassigned |
+| Gangsters | in progress as "Saint Volstead" | Hood Simulator |

@@ -15,3 +15,4 @@
 | S-011 | 2026-12-03 | MIT licence everywhere in the studio. Nothing copyrighted goes in the repos. | Robert |
 
 - S-012 (2026-12-03 12:36, Robert): optional original-zip mode allowed (player-supplied, never committed); goal is a game that plays similar with the zip, then playable without it.
+- S-013 (2026-12-03 12:44, Robert): 4-stage pipeline (desktop+zip, desktop no zip, mobile, triple copyright check); planned titles Biing, Call to Power, Tropico, Airline Tycoon, maybe Sudden Strike.

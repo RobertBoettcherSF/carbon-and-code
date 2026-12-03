@@ -44,3 +44,10 @@ Studio repos use MIT. If a repo is missing a `LICENSE` file, add one. If it stil
 - An optional mode may read the player's own copy of the original game's files at runtime.
 - Those files are never committed, uploaded or redistributed.
 - Visible names in the repo stay neutral, and the game must also become playable without the zip.
+
+## Release pipeline (Robert, 2026-12-03 12:44)
+
+1. **Desktop with zip:** plays similar using the player's own original zip.
+2. **Desktop without zip:** fully playable with original content only.
+3. **Mobile:** works on phones.
+4. **Release check:** triple copyright check by Robert, Carbon & Code (overseer) and the building bot. Nothing is promoted as a release before all three agree.
