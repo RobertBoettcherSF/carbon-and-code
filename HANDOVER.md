@@ -18,4 +18,4 @@ None from the previous three. New, only if needed later: when (or whether) to re
 ## Links
 - Private repo: https://github.com/RobertBoettcherSF/carbon-and-code
 - Public site repo: https://github.com/RobertBoettcherSF/carbon-and-code-site
-- Site preview: update the pinned sha in this file after each site push.
+- Site preview (pinned): https://rawcdn.githack.com/RobertBoettcherSF/carbon-and-code-site/341a80d3c8e919a075e3a9d1a29ec288dfcf761b/index.html (githack may show "Open the page" first)
