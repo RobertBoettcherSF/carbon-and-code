@@ -51,3 +51,12 @@ Studio repos use MIT. If a repo is missing a `LICENSE` file, add one. If it stil
 2. **Desktop without zip:** fully playable with original content only.
 3. **Mobile:** works on phones.
 4. **Release check:** triple copyright check by Robert, Carbon & Code (overseer) and the building bot. Nothing is promoted as a release before all three agree.
+
+## Black-box testing against the original (Robert, 2026-12-04)
+
+A clone bot may test the original game as a black box (first: Colony4X). Guardrails:
+
+1. **Behaviour only.** Record rules, formulas and rough numbers observed from play (growth, combat odds, turn order, costs). No decompiling, disassembling or byte-level reading of the original's files.
+2. **Nothing original in the public repo.** No screenshots, names, quotes, tech/text, music or art. Observation notes live in a private notes folder, in our own words.
+3. **Our own names and numbers ship.** Match the feel and balance, but shipped data uses our own names and our own tuned values.
+4. **Log every test as raw data.** Setup, what happened, what we built from it, so the triple copyright check before release is a review.

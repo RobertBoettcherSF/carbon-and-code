@@ -16,3 +16,6 @@
 
 - S-012 (2026-12-03 12:36, Robert): optional original-zip mode allowed (player-supplied, never committed); goal is a game that plays similar with the zip, then playable without it.
 - S-013 (2026-12-03 12:44, Robert): 4-stage pipeline (desktop+zip, desktop no zip, mobile, triple copyright check); planned titles Biing, Call to Power, Tropico, Airline Tycoon, maybe Sudden Strike.
+
+### S-014 (2026-12-04) Black-box testing method
+Robert and Colony4X decided Colony4X black-box tests against the original game. Robert approved the four guardrails in STUDIO-RULES.md ("ok you may proceed"). The method applies to later clones too.
