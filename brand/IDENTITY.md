@@ -43,3 +43,6 @@ Latin subsets as woff2, fetched from the Fontsource packages on jsDelivr (which 
 
 ## Imagery
 Original diagrams and in-game screenshots only, with Robert's agreement and only for titles cleared by the roster. No stock art, no AI images of real brands. Screenshots of games stay internal until the title is cleared.
+
+## Studio theme (Robert, 2026-12-04)
+`brand/audio/carbon-and-code-theme.mp3`: Robert's own instrumental track (4:34, 320 kb/s, 48 kHz stereo). No lyrics, so it needs no translation. Robert: "This sums it up pretty closely."
