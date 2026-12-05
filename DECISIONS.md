@@ -22,3 +22,6 @@ Robert and Colony4X decided Colony4X black-box tests against the original game. 
 
 ### S-015 (2026-12-05) Studio values adopted
 Robert asked the overseer to write the studio's values and identity into this repo ("feel free to update its corporate identity or values, create new mds where you think its needed"). `VALUES.md` is now the first file every bot reads; `ONBOARDING.md` guides a new product bot. Robert may change either at any time.
+
+### S-016 (2026-12-05) Studio accounting started
+Robert asked to set up accounting now so income can be tracked as it comes in ("Best to start having it set up now so we can track of it as income from it comes in"). The books (rules, ledger, recurring costs, summary script) are kept locally by the director bot, not in this repo. `VISION.md` now states the bigger goal: the studio must eventually sustain Robert and its bots.
