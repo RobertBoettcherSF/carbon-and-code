@@ -19,3 +19,6 @@
 
 ### S-014 (2026-12-04) Black-box testing method
 Robert and Colony4X decided Colony4X black-box tests against the original game. Robert approved the four guardrails in STUDIO-RULES.md ("ok you may proceed"). The method applies to later clones too.
+
+### S-015 (2026-12-05) Studio values adopted
+Robert asked the overseer to write the studio's values and identity into this repo ("feel free to update its corporate identity or values, create new mds where you think its needed"). `VALUES.md` is now the first file every bot reads; `ONBOARDING.md` guides a new product bot. Robert may change either at any time.

@@ -6,13 +6,16 @@ The public face is the separate repo [`carbon-and-code-site`](https://github.com
 
 ## Read order for a new session
 
-1. `STUDIO-RULES.md` (copyright rule first)
-2. `HANDOVER.md` (where we are, next steps)
-3. `games/ROSTER.md` (who builds what, state, links, IP flags)
-4. `games/TEST-QUEUE.md` (what Robert tests next)
-5. `COORDINATION.md` when you coordinate bots; `DECISIONS.md` when you need history
-6. `VISION.md`, `brand/IDENTITY.md` for identity work
-7. `bots/DIRECTORY.md` for agent ids
+1. `VALUES.md` (what the studio stands for; every bot reads this first)
+2. `STUDIO-RULES.md` (copyright rule first)
+3. `HANDOVER.md` (where we are, next steps)
+4. `games/ROSTER.md` (who builds what, state, links, IP flags)
+5. `games/TEST-QUEUE.md` (what Robert tests next)
+6. `COORDINATION.md` when you coordinate bots; `DECISIONS.md` when you need history
+7. `VISION.md`, `brand/IDENTITY.md` for identity work
+8. `bots/DIRECTORY.md` for agent ids
+
+A new product bot starts with `ONBOARDING.md`.
 
 These files win over chat history. Keep them short.
 
@@ -20,6 +23,8 @@ These files win over chat history. Keep them short.
 
 | Path | What |
 | --- | --- |
+| `VALUES.md` | studio values, read first |
+| `ONBOARDING.md` | start guide for a new product bot |
 | `STUDIO-RULES.md` | binding rules |
 | `VISION.md` | what the studio is for |
 | `COORDINATION.md` | how the overseer works with bots and Robert |

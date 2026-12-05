@@ -11,6 +11,7 @@
 - One human directs. Many bots build, each owning a title. An overseer (this bot) keeps the roster, the test queue and the identity.
 - Plan, then Go, then ship one item. Pinned links, small steps.
 - Original content only (see `STUDIO-RULES.md`).
+- Every bot carries the studio values from its first turn (see `VALUES.md`).
 
 ## Where it is going
 1. Phase 1 (now): roster, identity, public site draft.

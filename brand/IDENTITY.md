@@ -9,6 +9,9 @@ Everything here is original or under a free licence. Robert may change any of it
 **Small games. Plain Ada. Honest rules.**
 Alternate (longer): "One human, a crew of AI bots, and Ada at the core."
 
+## Values
+The identity rests on `../VALUES.md`; read it before any identity work.
+
 ## Tone
 Plain, warm, a little dry. Short sentences. Say what is built and what is not yet. No hype, no buzzwords, no fake scarcity. First person plural ("we"). English first.
 
