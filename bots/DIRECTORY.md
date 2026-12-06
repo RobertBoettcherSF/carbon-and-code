@@ -1,6 +1,6 @@
 # Game-related bots
 
-Agent ids as seen on 2026-12-03. Private-matter bots are not listed.
+Agent ids as seen on 2026-12-03, updated 2026-12-06. Private-matter bots are not listed.
 
 | Bot | Agent id | Title / role |
 | --- | --- | --- |
@@ -24,7 +24,8 @@ Agent ids as seen on 2026-12-03. Private-matter bots are not listed.
 | Poncelet Game Engine | 6615919d-d4c5-43a7-8fc0-f8e64c3cc7c8 | Poncelet engine design |
 | Game Engine Project | 22fedba5-267a-43b6-ba6b-bf72bc25cc94 | engine packaging of other games |
 | Smallholding | d359ada2-b9cb-42ca-abfb-98021514fbab | The Smallholding |
-| Sim Earth Clone | 49142023-4c03-4684-a8c3-1d29ba80d26a | planning |
+| Sim Earth Clone | 49142023-4c03-4684-a8c3-1d29ba80d26a | Biosphere Forge, in build (public repo https://github.com/RobertBoettcherSF/Biosphere-Forge) |
+| Plok Klon | fecb8ccf-3d31-4395-a472-bd42060fe8ad | Plok Klon (private repo; name exception S-017) |
 | Sim Ant Clone | 7f1e46a4-ad4d-4a30-bb7a-8f1abea904aa | planning |
 | Drone Tactic Software Repo | 0dad2cb2-d825-46d9-99a0-83242ff5169a | idea only |
 | Irlmaier Simulation | 79e249da-ff67-4727-a489-b642a24d309c | simulation (not a studio game) |
