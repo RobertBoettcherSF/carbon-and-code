@@ -15,7 +15,9 @@ Short and binding. Robert's word beats this file; changes get a line in `DECISIO
 - Doubt means: ask Robert before publishing.
 - **No forks of, and no connections to, existing repos or games we drew inspiration from** (S-009). Do not link, name, or import those projects in public files.
 - **MIT licence on every studio repo** (S-011). Nothing copyrighted goes in the repos.
-- **One named exception: Plok Klon (S-017, S-018).** The original name, characters and story are allowed there. Art, music, levels and code stay our own; assets we do not own stay in the private repo only; the repo stays private until permission is in writing. Details: `DECISIONS.md`. Every other title keeps this rule unchanged.
+- **Named exception: Plok Klon (S-017, S-018).** The original name, characters and story are allowed there. Art, music, levels and code stay our own; assets we do not own stay in the private repo only; the repo stays private until permission is in writing. Details: `DECISIONS.md`.
+- **Second exception: Desert Supply (S-021).** The SPI "The Campaign for North Africa" manual may be read as a blueprint for mechanics only; no rule text, maps, counter art, layout or the CNA/SPI name; `manual` calibration values only while private and replaced before any publication; the manual itself never goes into any repo. Details: `DECISIONS.md`.
+- Every other title keeps this rule unchanged.
 
 
 ## 2. Language
