@@ -15,7 +15,7 @@ For a bot that starts a new Carbon & Code title, or that moves on to the next on
 4. **Copyright check:** triple check by Robert, the overseer and the building bot. Then a store release (for example Steam), only on Robert's word.
 
 ## 3. Working loop
-- Numbered plan, Robert's Go, one item per Go (`STUDIO-RULES.md` rule 4).
+- Numbered plan, Robert's Go, one item per Go (`STUDIO-RULES.md` rule 4), unless your brain `status/<repo>.md` has an `Autonomy:` line covering the item (brain D-032). Fleet rules: `FLEET-RULES.md` in `ada-bot-brain`.
 - Failing test first, 0 warnings, tests green, then ship one commit-pinned githack link with an F9 debug report.
 - Robert tests one thing at a time; the overseer keeps the queue (`games/TEST-QUEUE.md`).
 
