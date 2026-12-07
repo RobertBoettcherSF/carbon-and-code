@@ -41,3 +41,13 @@ Robert, 12:55: "Ja, setz alle sechs so um" (the review of the ada-bot-brain repo
 
 ### S-021 (2026-12-06) Desert Supply: CNA manual allowed as mechanics blueprint
 Robert, 21:13: "Jetzt blockiert er sich aber selber, das Manual ist 644+ Mb und ich kann mir das nicht ausdenken. Aber ich fände es als Basis gut, weil wir 5 Spieler auf jeder Seite gut simulieren und virtuell gut testen können. Physisch wird das ja kaum einer spielen…" So Desert Supply (original Ada simulation of the WWII North Africa campaign 1940-43, logistics as the main opponent) may read the SPI "The Campaign for North Africa" manual (archive.org) as a blueprint for game mechanics: phases, the 5-player-per-side roles, consumption rules, combat procedures and table structure (mechanics are not protected). It must not copy rule text verbatim, maps, counter art or layout, and must not use the name CNA or SPI in the game. Numbers come from historical sources where possible; manual values may serve as calibration only while the repo is private, each value tagged in `data/` with a source column (`manual` or the historical source), and every `manual` value must be replaced before any publication. The manual PDF and scans never go into any repo. The repo stays private until the triple copyright check. S-002 still applies to every other project.
+
+### S-022 (2026-12-07) Squad Tactics: clean-room build from a mechanics design doc
+Robert, 2026-12-06: "Warum machen wir keinen neuen Bot, du liest den Code und erstellst Design doc und er erstellt dann aufgrund des Design doc? Dann hat er den Code ja wirklich nie gesehen?" On 2026-12-07 11:18 he chose: "Ja, leg den Bau-Bot an, die fünf Punkte soll er anders lösen".
+Clean-room rules for the reference source (licence: non-commercial):
+- The director (Steve) is the dirty side and alone reads the source. The source and dirty notes stay in a private folder on the box and never reach any repo or the builder.
+- The builder bot "Squad Tactics" (id 9b4b6f51-e059-451e-9532-a89c7f02b03b) gets only the clean design doc, at `/workspace/squad-tactics-handover/DESIGN.md`.
+- The builder must deliberately solve five points differently and document its alternatives in `docs/DEVIATIONS.md`: the campaign graph of zones, clues and objectives; ray-based cover; the hit-chance step order; the AI decision cascade; the power suit with a separate structure pool.
+- Everything else (names, setting, values, art, text) is authored fresh.
+- The repo `RobertBoettcherSF/squad-tactics` is private at first.
+- This repo does not name the reference source, its studio or the private folder path. S-002 still applies.

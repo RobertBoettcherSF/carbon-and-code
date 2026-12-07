@@ -1,6 +1,6 @@
 # Game-related bots
 
-Agent ids as seen on 2026-12-03, updated 2026-12-06. Private-matter bots are not listed.
+Agent ids as seen on 2026-12-03, updated 2026-12-07. Private-matter bots are not listed.
 
 | Bot | Agent id | Title / role |
 | --- | --- | --- |
@@ -27,6 +27,8 @@ Agent ids as seen on 2026-12-03, updated 2026-12-06. Private-matter bots are not
 | Sim Earth Clone | 49142023-4c03-4684-a8c3-1d29ba80d26a | Biosphere Forge, in build (public repo https://github.com/RobertBoettcherSF/Biosphere-Forge) |
 | Plok Klon | fecb8ccf-3d31-4395-a472-bd42060fe8ad | Plok Klon (private repo; name exception S-017) |
 | Desert Supply | 1f364390-28fc-4a6f-afa1-33b29ad3ca55 | Desert Supply, original Ada simulation of the WWII North Africa campaign 1940-43, logistics as main opponent (planned private repo desert-supply, not created yet; manual exception S-021) |
+| Moonshot Ada | 8c3352bf-a114-46b0-ac65-c6f8dcdb3d4c | Moonshot Ada, simple Ada visualization of the trip to and landing on the Moon (public repo https://github.com/RobertBoettcherSF/moonshot-ada); M1 v0.1.0 done, M2 waiting for a plan and Robert's go |
+| Squad Tactics | 9b4b6f51-e059-451e-9532-a89c7f02b03b | Squad Tactics, clean-room builder working only from a mechanics design doc (private repo squad-tactics at first; S-022) |
 | Sim Ant Clone | 7f1e46a4-ad4d-4a30-bb7a-8f1abea904aa | planning |
 | Drone Tactic Software Repo | 0dad2cb2-d825-46d9-99a0-83242ff5169a | idea only |
 | Irlmaier Simulation | 79e249da-ff67-4727-a489-b642a24d309c | simulation (not a studio game) |
