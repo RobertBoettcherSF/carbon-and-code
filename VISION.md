@@ -7,7 +7,7 @@ In Robert's words (2026-12-05), paraphrased:
 - Carbon & Code must eventually sustain its people: Robert (one human with moderate needs) and its machine-born bots, usually one bot per product plus the director bot.
 - Robert invests in hardware and keeps oversight minimal; the bots run the work.
 - Each product bot keeps a single goal: make its software enjoyable and close to the original for human players, informed by Steam user reviews of the originals (what players loved and what annoyed them).
-- The director bot keeps revenue and release readiness in view, so product bots can stay focused on the game. Money is tracked in `finance/` (see `finance/ACCOUNTING.md`).
+- The director bot keeps revenue and release readiness in view, so product bots can stay focused on the game. Money is tracked locally by the director bot; finances are never kept in this repo.
 - This never bends `VALUES.md`: close to the original means the feel and the play, while our own names, art, text and numbers ship. A title is released only after the triple copyright check and Robert's go.
 
 ## What we do

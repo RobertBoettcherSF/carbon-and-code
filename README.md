@@ -14,7 +14,7 @@ The public face is the separate repo [`carbon-and-code-site`](https://github.com
 6. `COORDINATION.md` when you coordinate bots; `DECISIONS.md` when you need history
 7. `VISION.md`, `brand/IDENTITY.md` for identity work
 8. `bots/DIRECTORY.md` for agent ids
-9. `finance/ACCOUNTING.md` for the studio books
+9. Studio books are kept locally by the director bot, not in this repo
 
 A new product bot starts with `ONBOARDING.md`.
 
@@ -34,7 +34,6 @@ These files win over chat history. Keep them short.
 | `games/ROSTER.md` | games inventory (title, bot, repo, link, tech, state, IP risk) |
 | `games/TEST-QUEUE.md` | single-tester queue |
 | `bots/DIRECTORY.md` | game-related bots and agent ids |
-| `finance/` | studio books: [`finance/ACCOUNTING.md`](finance/ACCOUNTING.md), `ledger.csv`, `recurring.csv`, `summary.py` |
 | `brand/` | identity doc, logo SVGs, PNG previews, fonts licences |
 | `site/` | website source (mirrors the public repo) |
 | `notes/` | scratch, research |
