@@ -40,6 +40,10 @@ Never ask him to open two things at once. The queue is `games/TEST-QUEUE.md`.
 
 Studio repos use MIT. If a repo is missing a `LICENSE` file, add one. If it still says "All rights reserved", change it to MIT after confirming the tree holds only our original work (and correctly attributed free-licence third-party code, such as fonts or a runtime exception noted in NOTICE).
 
+## 7. Operations and project teams (S-023)
+
+Add a component, bot role or routine only for a named failure. Routines are idempotent; failures get a timeout, at most 3 attempts with backoff, then the "zur Prüfung" list for Bordwache. Bordwache watches four signals per bot and routine. Games are designed for 1 to 6 AI or human player slots, serializable versioned state and command-based actions, so multiplayer and online saves are easy to add. Each project has one project bot with one task, supervised by Carbon & Code, with optional review by Quality control: at most 3 bots per project. Details: `docs/S-023-simple-first-operations.md`.
+
 ## Original-game data mode (Robert, 2026-12-03 12:36)
 
 > "I think having an option using an original zip is fine. Goal is always we make a game that plays similar with zip, then we work out playable without it too."

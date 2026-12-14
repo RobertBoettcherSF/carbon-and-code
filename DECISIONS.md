@@ -51,3 +51,13 @@ Clean-room rules for the reference source (licence: non-commercial):
 - Everything else (names, setting, values, art, text) is authored fresh.
 - The repo `RobertBoettcherSF/squad-tactics` is private at first.
 - This repo does not name the reference source, its studio or the private folder path. S-002 still applies.
+
+### S-023 (2026-12-14) Simple first, idempotent routines, four signals, small teams
+Robert, 2026-12-14: "OK" to turning the parts of a system design video that fit us into a studio decision. Full text: `docs/S-023-simple-first-operations.md`.
+- Simple first: add a component, bot role or routine only for a named failure or bottleneck (fits red-test-first).
+- Routines and bot jobs are idempotent, with deterministic names for outputs; nothing is created, committed or pushed twice.
+- Hard timeouts, backoff with jitter, at most 3 attempts, then the "zur Prüfung" list that Bordwache reports.
+- Four signals per bot and routine (runtime, activity, errors, waiting on Robert); report outliers and the worst case, not averages.
+- Design for multiplayer and online saves from day one: 1 to 6 interchangeable AI or human player slots; game state separate from rendering and input, serializable, deterministic and versioned; actions as commands shared by local play, network play and save/load. Caching, replicas, sharding, CDN and rate limiting are not built now but must not be blocked by the design.
+- Team per project: one project bot with one task (the game as close to the original as possible in gameplay and mechanics, with our own names, graphics and texts), supervised by Carbon & Code; Quality control may review; no further bots, so at most 3 per project.
+Amendment, Robert 2026-12-14 (paraphrased): multiplayer and online saves benefit nearly all our games, since most have 1 to 6 AI or human players, so the design should allow for them from the start. Each project bot gets only one task from him, the director supervises, Quality control at most looks over it, and no more bots join a project because three running together already cost enough usage.

@@ -30,6 +30,7 @@ These files win over chat history. Keep them short.
 | `VISION.md` | what the studio is for |
 | `COORDINATION.md` | how the overseer works with bots and Robert |
 | `DECISIONS.md` | dated decisions log |
+| `docs/` | longer decision texts (for example S-023) |
 | `HANDOVER.md` | state and next steps |
 | `games/ROSTER.md` | games inventory (title, bot, repo, link, tech, state, IP risk) |
 | `games/TEST-QUEUE.md` | single-tester queue |
